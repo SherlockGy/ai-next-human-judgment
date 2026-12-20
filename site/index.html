@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>AI 的下一步 · 智能边界与人的判断</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<main id="app">
+<header>
+<div class="logo">
+<svg viewBox="0 0 38 38" aria-hidden="true"><path d="M8 4H4v8M29 4h5v8M4 26v8h5m20 0h5v-8"/><path d="m14 10 13 9-13 9z" fill="#a6d9ff" stroke="none"/></svg>
+<h1>AI 的下一步</h1><span class="subtitle">智能边界与人的判断</span></div>
+<nav class="tabs" aria-label="切换内容">
+<button id="tabFilm" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="2.6" y="4" width="19" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>影片</button>
+<button id="tabMap" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 5l6-2 8 3 6-2v15l-6 2-8-3-6 2zM8 3v15m8-12v15"/></svg>逻辑地图</button>
+<button id="tabStage" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg>摄影棚</button>
+</nav>
+</header>
+<div id="base">
+<div id="site">
+<section id="deck21"><div id="projection">
+<video controls playsinline preload="auto" id="movie" aria-label="AI 的下一步" poster="/assets/cover.jpg" src="/AI-Next-Human-Judgment-4K.mp4"></video>
+<div id="last" hidden><strong>这一次，换你掌镜。</strong>
+<div><button id="enter">进入摄影棚</button><button id="replay">从头再看</button></div></div>
+<div id="soloEnd" hidden><strong>危险流浪者 · 出击</strong>
+<div><button id="resume">回到正片</button><button id="again">再看一次</button></div></div>
+<div id="problem" hidden><p>这里可以打开合并好的 4K 影片，也可以直接进入逻辑地图或摄影棚。</p><label>打开本地视频<input id="file" type="file" accept="video/mp4" hidden></label></div>
+</div>
+<div class="bar">
+<button id="go21" title="播放或暂停" aria-label="播放"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20Z" fill="currentColor" stroke-width="1"/></svg></button>
+<span id="cueName"></span>
+<input id="seek21" type="range" min="0" max="588.5" value="0" step="any" aria-label="影片进度"><span class="time" id="duration">09:48.5</span>
+<button id="mute21" aria-label="静音" title="静音"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z"/><path id="volume21" d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/></svg></button>
+<input type="range" id="level21" min="0" max="1" step=".01" value="1" aria-label="音量">
+<select id="speed21" aria-label="播放速度" title="播放速度"><option value=".5">0.5×</option><option value=".75">0.75×</option><option selected value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="1.75">1.75×</option><option value="2">2×</option></select><span class="signal">4K</span><div role="group" aria-label="清晰度" hidden><button id="hd" aria-pressed="true">1080p</button><button id="uhd" aria-pressed="false">4K</button></div>
+<button id="full21" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 10V4H10M14 4H20V10M4 14V20H10M14 20H20V14"/></svg></button></div>
+</section>
+<aside><div class="line">章节<b>13 章</b></div>
+<nav id="chapters" aria-label="影片章节"></nav>
+<button id="show" aria-pressed="false"><span><svg viewBox="0 0 24 24"><path d="m7 4 12 8L7 20z"/></svg><span id="standalone">单看《出击》</span></span><small>56 秒</small></button></aside>
+</div>
+<footer id="footer">
+
+<div id="music"><div><b>Enog</b><small>讲解配乐 · DJ阿越</small></div></div><nav class="tools" aria-label="影片资料"><a href="/assets/script.md" download>台本</a><a href="/assets/captions.srt" download>字幕</a><a href="/assets/map.png" download>逻辑图</a><a href="https://github.com/SherlockGy/gipsy-danger-metal" target="_blank" rel="noopener noreferrer">《出击》项目 ↗</a></nav></footer>
+</div>
+<div id="exhibit" hidden></div>
+</main>
+<script src="chapters.js"></script>
+<script src="index.js"></script>
+</body></html>

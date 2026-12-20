@@ -1,0 +1,33 @@
+{
+  "name": "ai-next-human-judgment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "《AI 的下一步》中文短片、交互地图与虚拟摄影棚",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node tools/check.mjs",
+    "build": "node tools/build.mjs",
+    "serve": "node tools/server.mjs",
+    "watch": "node tools/watch.mjs",
+    "reference": "node tools/reference.mjs",
+    "plates": "node tools/plates.mjs",
+    "render": "node tools/render.mjs",
+    "mix": "node tools/audio.mjs",
+    "compose": "node tools/compose.mjs",
+    "film": "node tools/film.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "restore": "node tools/watch.mjs --join",
+    "joiner": "node tools/joiner.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.5.1",
+    "esbuild": "0.28.2",
+    "mp4-muxer": "5.2.2",
+    "mp4box": "2.3.0",
+    "playwright-core": "1.66.1",
+    "three": "0.187.0"
+  }
+}

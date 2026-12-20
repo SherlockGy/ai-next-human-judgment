@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>智能边界与人的判断 · 逻辑地图</title>
+<link rel="stylesheet" href="map.css">
+<canvas id="stage" aria-label="全片逻辑地图，可拖动或滚轮缩放"></canvas>
+<header><div><small>逻辑地图　 /　 181 秒</small><h1>AI 的下一步：智能边界与人的判断</h1></div>
+<div class="controls"><button id="flat" class="check">正俯视</button><button id="ref" class="check">核对原图</button><button id="read" aria-expanded="false" aria-controls="sheet12">查概念</button><button id="fit">核对全图</button><button id="clean">净画面</button><button id="wide">全屏</button></div></header>
+<aside id="sheet12" aria-label="查阅概念" hidden>
+<div class="upper"><small id="topic12"></small><div id="aux12"><button id="back12" class="minor" title="上一个概念">上一步</button><button class="minor" id="close12" title="收起查阅">收起</button></div></div>
+<div class="content" id="body12">
+ <div class="pick"><select aria-label="选择概念" id="list12"></select></div>
+ <p id="anchor12"></p>
+ <div class="label"><span id="flag12">读懂关系</span><button id="switch12"></button></div>
+ <div id="note12" aria-live="polite" hidden></div><div id="links12"></div>
+</div>
+<div class="lower"><button id="return12" hidden></button><button id="clip12" hidden></button><div id="agree12"></div></div>
+</aside><div id="trail12" hidden><button id="end12">返回查阅</button></div>
+<div id="tip">轻点画面恢复控件</div>
+<footer><div class="row"><div id="status"></div><div id="hint">拖动平移　滚轮缩放　空格播放　双击复位</div></div>
+<div class="track"><time id="now">00.0</time><input aria-label="全片地图秒数" type="range" min="0" max="181" step=".01" value="0" id="scrub"><time>181.0 s</time></div>
+<div class="row"><div class="controls"><button id="play">▶　沿线漫游</button></div><div class="controls" id="ch"></div></div></footer>
+<script src="map.js"></script>
+</html>

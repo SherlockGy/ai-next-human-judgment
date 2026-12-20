@@ -1,0 +1,19 @@
+{
+  "project": "SherlockGy/ai-next-human-judgment",
+  "tag": "v1.0.0",
+  "name": "AI-Next-Human-Judgment-4K.mp4",
+  "bytes": 2674241118,
+  "sha256": "03a13fcbc2544b87a9b734b02f3566d28bfe6591868dd5a20e897b7bdbc27ea1",
+  "parts": [
+    {
+      "name": "AI-Next-Human-Judgment-4K.mp4.001",
+      "bytes": 1337120559,
+      "sha256": "683999a9276d749e86c7511d12618a0f2aeaa21e8791252f9fbe46238b6a790a"
+    },
+    {
+      "name": "AI-Next-Human-Judgment-4K.mp4.002",
+      "bytes": 1337120559,
+      "sha256": "9a7502b6172d7c50483393887076c73503a6aaa9d6e261c4971308e5284d1665"
+    }
+  ]
+}

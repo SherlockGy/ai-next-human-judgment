@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>AI 的下一步 · 合并 4K 影片</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#edf2fc;background:#070e18;color-scheme:dark}
+body{margin:0;padding:6vh 6vw;min-height:100svh;display:grid;align-content:center;background:radial-gradient(ellipse at 25% 32%,#112842 2%,transparent 58%),linear-gradient(145deg,#09121e,#060b12)}
+header,footer,main,.specs,.file{display:flex;align-items:center;justify-content:space-between}
+header,footer,main{width:100%;max-width:1300px;margin:auto}
+header{letter-spacing:.08em;font-size:16px;font-weight:600;padding-bottom:27px;border-bottom:1px solid #ffffff1f}
+header span{display:inline-flex;gap:12px;align-items:center}header svg{color:#c2e5ff}
+header small,footer{color:#97aabd;font-weight:400;font-size:13px}
+main{padding:clamp(38px,7vh,98px) 0;gap:clamp(32px,5vw,100px)}
+figure{margin:0;flex:1.5;min-width:0}
+img{width:100%;border-radius:12px;display:block;box-shadow:0 14px 48px #0308154f}
+.specs{color:#aebfd2;font-size:13px;gap:1em;justify-content:flex-start;letter-spacing:.035em;margin-top:22px;font-variant-numeric:tabular-nums}
+.specs span+span{border-left:1px solid #ffffff30;padding-left:1em}
+article{flex:1;min-width:310px}
+h1{font-size:clamp(29px,3vw,45px);font-weight:650;margin:0 0 12px;letter-spacing:-.01em}
+p{color:#abbdcf;font-size:15px;margin:0 0 25px;line-height:1.75}
+.file{gap:12px;justify-content:flex-start;border-top:1px solid #8baacc35;padding:16px 0;font-size:14px}
+.file strong{font-size:16px;letter-spacing:.08em;font-family:ui-monospace,monospace}
+.file span{color:#98acca;margin-left:auto;font-variant-numeric:tabular-nums}
+.file svg{color:#abcafa}
+.file.done span{color:#8ae0c5}.file.bad span{color:#ffaa97}
+#action,#save{display:block;min-height:50px;line-height:50px;padding:0 18px;width:100%;font-size:16px;text-align:center;color:#111b2a;background:#ffcd8b;border:0;border-radius:9px;cursor:pointer;text-decoration:none;font-weight:600;margin-top:20px;font-family:inherit}
+#action:hover,#save:hover{background:#ffdaaa}
+#action:disabled{color:#9cb3cb;background:#172636;cursor:wait}
+#status{margin-top:13px;font-size:13px;line-height:1.65;color:#b6c7da;min-height:22px}
+#status.bad{color:#ffb290}
+.track{height:3px;background:#354e69;border-radius:2px;overflow:hidden}
+#bar{height:100%;background:#ffca86;width:0}
+footer{border-top:1px solid #ffffff1f;padding-top:22px;gap:16px;flex-wrap:wrap}
+code{font:12px ui-monospace,monospace;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+body.drop article{outline:2px dashed #ffcd8b;outline-offset:20px;border-radius:8px}
+@media(max-width:780px){main{display:block}figure{margin-bottom:36px}article{min-width:auto}header small{display:none}.specs{font-size:11px;gap:.6em}}
+</style>
+<header><span><svg viewBox="0 0 32 32" width="29" height="29" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10V3h7m12 0h7v7M3 22v7h7m12 0h7v-7"/><path fill="currentColor" d="M12 10l9 6-9 6z"/></svg>AI 的下一步</span><small>智能边界与人的判断</small></header>
+<main>
+<figure><img alt="《AI 的下一步》片名画面" src="data:image/jpeg;base64,COVER_DATA">
+<figcaption class="specs"><span>3840 × 2160</span><span>24 fps</span><span>09:48.5</span><span>2.49 GiB</span></figcaption></figure>
+<article>
+<h1>合并 4K 影片</h1>
+<p>把下载好的两卷一起拖到这里。浏览器会在本机核对文件，校验通过后保存原始 MP4。</p>
+<div class="file" id="part1"><svg width="21" height="23" viewBox="0 0 22 24" stroke="currentColor" fill="none"><path d="M3 2h10l6 6v14H3zM13 2v6h6M7 13h8m-8 4h5"/></svg><strong>.001</strong>第一卷<span>等待选择</span></div>
+<div class="file" id="part2"><svg width="21" height="23" viewBox="0 0 22 24" stroke="currentColor" fill="none"><path d="M3 2h10l6 6v14H3zM13 2v6h6M7 13h8m-8 4h5"/></svg><strong>.002</strong>第二卷<span>等待选择</span></div>
+<div class="track"><div id="bar"></div></div>
+<input type="file" multiple hidden id="input">
+<button id="action" type="button">选择两卷并合并</button>
+<a id="save" hidden>保存 4K 影片</a>
+<div role="status" aria-live="polite" id="status">可以断网使用。请为影片预留至少 2.5 GiB 空间。</div>
+<noscript>请在浏览器中打开此文件并启用 JavaScript。</noscript>
+</article>
+</main>
+<footer><span>原片 SHA-256</span><code id="sum"></code></footer>
+<!-- BUNDLE -->
+</html>

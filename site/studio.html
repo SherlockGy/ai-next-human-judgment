@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>换你掌镜 · 危险流浪者</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="studio.css"></head>
+<body><main id="stage">
+<canvas id="world" width="1920" height="1080" tabindex="0" aria-label="摄影棚。拖动环绕，右键平移，滚轮变焦，双击选取焦点。"></canvas>
+<div id="veil"></div><div id="glass"></div>
+<div id="dial">
+<header>
+<div role="group" aria-label="表面" id="surface" class="group">
+<button aria-pressed="true">金属</button><button aria-pressed="false">白模</button><button aria-pressed="false">线框</button>
+</div>
+<div role="group" aria-label="摄影工具" class="group">
+<button id="param" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 7h6m5 0h5M4 17h2m6 0h8"/><circle cx="12.5" cy="7" r="2.5"/><circle cx="9" cy="17" r="2.5"/></svg>调节</button>
+<button id="still" title="保存一张不含界面的 4K 剧照"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg>拍照</button>
+<button id="full" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></button>
+</div></header>
+<div id="box" hidden>
+<label for="lens">镜头视角<output id="fov"></output></label><input type="range" id="lens" step=".01" min="1.1" max="11.5">
+<label for="beam">背光<output id="lum"></output></label><input type="range" id="beam" min="0" max="180" step="1">
+<label for="gap">装甲拆分<output id="ratio"></output></label><input type="range" id="gap" min="0" max="100" step="1">
+<hr><div class="switch"><button id="ladder" aria-pressed="true">显示楼梯</button><button id="reset">复位</button></div>
+</div>
+<small id="toolTip">拖动环绕　 ·　右键平移　 ·　滚轮变焦　 ·　双击对焦　 ·　H 隐藏控件</small>
+<footer><div id="lensBank" class="group">
+<button id="walk"><svg viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z"/></svg><span>跟拍</span></button>
+<span class="sep"></span>
+<button data-view="0" aria-pressed="true">仰望</button><button data-view="1">全景</button><button data-view="2">楼梯</button><button data-view="3">面镜</button><button data-view="4">背光</button>
+</div></footer>
+<input type="range" title="沿楼梯绕到机甲背后" aria-label="跟拍进度" id="seek" min="0" max="9.1" step=".01" value="0">
+<div id="toast" role="status"></div></div>
+<div id="frame"></div>
+<aside id="boot"><div><small>危险流浪者　 /　 第 273 帧</small><h1>换你掌镜。</h1><div id="load"><i id="bar"></i></div><p id="msg">正在打开三维摄影棚…</p></div></aside>
+</main>
+<script src="/编导/舞台/摄影棚.js"></script>
+
+
+<script src="studio.js"></script>
+</body></html>

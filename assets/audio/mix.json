@@ -1,0 +1,162 @@
+{
+  "sampleRate": 48000,
+  "channels": 2,
+  "bits": 16,
+  "sha256": "5dffdabe9d4995b5a3b6053856563bec7e55dd907b59c87f470189dd6bad0611",
+  "scenes": [
+    {
+      "scene": 1,
+      "samples": 5184000,
+      "tracks": [
+        {
+          "role": "voice",
+          "file": "01-voice.wav"
+        },
+        {
+          "role": "music",
+          "file": "01-music.wav"
+        },
+        {
+          "role": "effects",
+          "file": "01-effects.wav"
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "samples": 2592000,
+      "tracks": [
+        {
+          "role": "voice",
+          "file": "02-voice.wav"
+        },
+        {
+          "role": "music",
+          "file": "02-music.wav"
+        },
+        {
+          "role": "effects",
+          "file": "02-effects.wav"
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "samples": 4608000,
+      "tracks": [
+        {
+          "role": "voice",
+          "file": "03-voice.wav"
+        },
+        {
+          "role": "music",
+          "file": "03-music.wav"
+        },
+        {
+          "role": "effects",
+          "file": "03-effects.wav"
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "samples": 1824000,
+      "tracks": [
+        {
+          "role": "voice",
+          "file": "04-voice.wav"
+        },
+        {
+          "role": "music",
+          "file": "04-music.wav"
+        },
+        {
+          "role": "effects",
+          "file": "04-effects.wav"
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "samples": 2112000,
+      "tracks": [
+        {
+          "role": "voice",
+          "file": "05-voice.wav"
+        },
+        {
+          "role": "music",
+          "file": "05-music.wav"
+        },
+        {
+          "role": "effects",
+          "file": "05-effects.wav"
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "samples": 2880000,
+      "tracks": [
+        {
+          "role": "screen",
+          "file": "06-screen.wav"
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "samples": 3192000,
+      "tracks": [
+        {
+          "role": "voice",
+          "file": "07-voice.wav"
+        },
+        {
+          "role": "music",
+          "file": "07-music.wav"
+        },
+        {
+          "role": "effects",
+          "file": "07-effects.wav"
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "samples": 2496000,
+      "tracks": [
+        {
+          "role": "voice",
+          "file": "08-voice.wav"
+        },
+        {
+          "role": "music",
+          "file": "08-music.wav"
+        },
+        {
+          "role": "effects",
+          "file": "08-effects.wav"
+        }
+      ]
+    },
+    {
+      "scene": 9,
+      "samples": 3360000,
+      "tracks": [
+        {
+          "role": "voice",
+          "file": "09-voice.wav"
+        },
+        {
+          "role": "music",
+          "file": "09-music.wav"
+        },
+        {
+          "role": "effects",
+          "file": "09-effects.wav"
+        }
+      ]
+    }
+  ]
+}
